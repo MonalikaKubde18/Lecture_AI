@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.env
+
+# Virtual environments
+backend/venv/
+
+# Backend generated content
+backend/uploads/
+backend/exports/
+backend/lecture_data/
+
+# Root generated content
+uploads/
+lecture_data/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
